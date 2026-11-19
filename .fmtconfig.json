@@ -1,0 +1,14 @@
+{
+	"schemaVersion": 1,
+	"id": "kdcokenny-opencode-notify",
+	"enabled": true,
+	"excludeDirs": [],
+	"fixturePaths": [],
+	"exemptPaths": [],
+	"indentStyleOverrides": {},
+	"gofmtManaged": false,
+	"notes": [
+		"本仓无 .gitignore, dist/ 构建产物已入库, 由 fmt-repo-hygiene 报告 —— 这是刻意保留的仓库卫生问题, 不用 excludeDirs 掩盖",
+		"旧配置 [fmt-profiles/kdcokenny-opencode-notify.json] 的 28 条 [excludeDirs] 已按层重新分配: 产物与工具私有目录由 [collect.mjs] 的 [DEFAULT_EXCLUDE_DIRS] 地板层覆盖, [logs] 与 [tmp] 与 [.tmp] 与 [patches] 与 [bundles] 与 [_gsdata_] 由全局层 [~/.agents/fmt/.fmtconfig.json] 覆盖, 本项目无特有排除项故为空"
+	]
+}
