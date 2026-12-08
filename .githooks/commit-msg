@@ -10,8 +10,17 @@
 #
 # NOTE 本文件必须是 LF 换行, CRLF 会让 sh 无法执行。
 
-# NOTE 单点共享的门禁脚本默认路径 (第三级回退)
-SHARED_CHECKER="E:/vscode-workspace-temp/tools/check_commit_msg.py"
+# NOTE 单点共享的门禁脚本默认路径 (第三级回退): 环境变量优先, 未设或指向不存在时回退缺省盘符根。
+#      候选探测是决策台账 D4 的口径 —— 变量值配错不应让门禁彻底失效, 应能落回本机可用路径。
+SHARED_CHECKER=""
+for shared_root in "${MY_DRIVE_ROOT_E:-}" "E:"; do
+    [ -z "$shared_root" ] && continue
+    shared_path="${shared_root%/}/vscode-workspace-temp/tools/check_commit_msg.py"
+    if [ -f "$shared_path" ]; then
+        SHARED_CHECKER="$shared_path"
+        break
+    fi
+done
 
 # NOTE 判断一个取值是否视为真: 1 / true / yes / on (大小写不敏感) 为真; false / 0 / no / off / 空 为假。
 is_truthy() {
