@@ -39,7 +39,7 @@
 		}
 	},
 	"gate": {
-		"command": "python E:/vscode-workspace-temp/tools/check_commit_msg.py --check --file {file} --repo {repo}",
+		"command": "python tools/check_commit_msg.py --check --file {file} --repo {repo}",
 		"passCodes": [
 			0
 		],
