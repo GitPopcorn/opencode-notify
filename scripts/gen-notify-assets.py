@@ -1,7 +1,10 @@
 from PIL import Image, ImageDraw, ImageFont
 import os
 
-out_dir = r"E:\opencode-tools-workspace\kdcokenny-opencode-notify\dist\kdco-notify-win\assets"
+# VAR 输出目录: 按本脚本自身位置推导 (<repo>/scripts/ -> <repo>/dist/kdco-notify-win/assets),
+#     使脚本在任何磁盘位置都能运行, 不再依赖写死的 E 盘仓内绝对路径。
+_REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+out_dir = os.path.join(_REPO_ROOT, "dist", "kdco-notify-win", "assets")
 os.makedirs(out_dir, exist_ok=True)
 
 SIZE = 256
