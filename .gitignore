@@ -1,0 +1,6 @@
+tmp/
+bak/
+*.tmp
+*.temp
+*.bak
+*.backup
