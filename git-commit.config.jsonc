@@ -47,7 +47,7 @@
 	},
 	"notes": [
 		"This repository follows rule set [G3], the typical form is `type(scope): summary`.",
-		"The type must consist only of lowercase letters, digits, and underscores, with a maximum length of 10 characters (e.g., chore, feat, docs).",
+		"The type must consist only of lowercase letters `a-z`, digits `0-9`, and underscores `_`, with a maximum length of `10` characters (e.g., `chore`, `feat`, `docs`).",
 		// "The type should adhere to the Conventional Commits specification as closely as possible.",
 		"Single line only: no date prefix, no device code, no AI marker, no Chinese punctuation."
 	]
